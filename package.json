@@ -15,7 +15,7 @@
 		"lib/",
 		"cordis.patch.yml",
 		"README.md",
-		"LICENSE"
+		"LICENSE", "LICENSE-MIT"
 	],
 	"dsh": {
 		"bundle": {
@@ -34,7 +34,7 @@
 		"llm-provider"
 	],
 	"author": "Xiangzhe",
-	"license": "MIT",
+	"license": "AGPL-3.0-only",
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/xz-dev/dsh-openai-api-provider.git"

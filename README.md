@@ -48,4 +48,4 @@ Tests use a local HTTP stub; no network or credentials.
 
 ## License
 
-MIT
+Licensed under [AGPL-3.0-only](LICENSE). Code contributed before ab58a9a was released under the MIT License (see [LICENSE-MIT](LICENSE-MIT)); those notices are retained.
